@@ -1,0 +1,13 @@
+# venv
+.venv/
+__pycache__/
+*.pyc
+
+# generated pipeline artifacts (пересобираются build_index.py)
+data/processed/
+data/index/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
