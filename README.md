@@ -3,9 +3,6 @@
 Учебный RAG на текстовых описаниях пакетов PyPI: **TF-IDF + demo-ответ с источниками**.
 Pipeline: данные → чанки → индекс → поиск → ответ.
 
-Сделано по образцу [MaratNotes/rag-tutorial](https://github.com/MaratNotes/rag-tutorial)
-на собственных данных (PyPI вместо жалоб потребителей).
-
 **Документы разработки:** [doc/](doc/) · **Данные:** [doc/DATA.md](doc/DATA.md) ·
 **Улучшения:** [homework/IMPROVEMENTS.md](homework/IMPROVEMENTS.md)
 
